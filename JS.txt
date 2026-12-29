@@ -1,0 +1,60 @@
+2. JavaScript fundamentals
+var vs let vs const? (Scope, hoisting, temporal dead zone.)
+What is hoisting?
+What is a closure? Give a real use case. (Data privacy, debounce, function factories.)
+Explain the event loop: call stack, microtasks, macrotasks. (Promise callbacks run before setTimeout.)
+== vs ===?
+How does this work? Arrow vs regular functions?
+call, apply, bind?
+Promises vs async/await. How do you handle errors in each?
+Promise.all vs allSettled vs race vs any?
+Shallow vs deep copy? (Spread is shallow; structuredClone is deep.)
+map, filter, reduce, forEach: differences?
+Debounce vs throttle. Implement debounce. (Common live-coding task.)
+What is event delegation / bubbling / capturing?
+null vs undefined?
+What are prototypes and prototypal inheritance?
+3. React core
+What is the virtual DOM and how does reconciliation work?
+Why do lists need key? Why is index as key risky?
+Props vs state?
+Controlled vs uncontrolled components?
+Explain useEffect and its dependency array. What does the cleanup function do?
+useState vs useRef? (A ref changes without re-rendering.)
+useMemo vs useCallback vs React.memo, and when not to use them?
+What causes a component to re-render?
+What is prop drilling and how do you avoid it? (Context, composition, state libraries.)
+Context API: when is it a bad fit? (Frequently changing values re-render all consumers.)
+What are custom hooks? Give one you've written.
+Rules of hooks, and why do they exist?
+What are error boundaries?
+What is lifting state up?
+React 18/19 features: batching, useTransition, Suspense, Server Components?
+Why shouldn't you mutate state directly?
+4. Reusable components & architecture (straight from the JD)
+How do you design a reusable component library? (Consistent props API, composition, variants, accessibility, docs/Storybook.)
+Composition vs configuration (many props vs children/slots)?
+How do you structure folders in a medium-to-large React app?
+State management: when would you use Redux Toolkit, Zustand, or React Query?
+Server state vs client state? (Strong answer: React Query/SWR for server data.)
+How do you translate a Figma design into pixel-accurate, responsive code?
+5. Performance (also from the JD)
+How do you find and fix a slow React component? (React DevTools Profiler, memoization, avoiding unnecessary renders.)
+Code splitting and lazy loading: React.lazy + Suspense?
+How do you render a list of 10,000 items? (Virtualization: react-window or TanStack Virtual.)
+What are Core Web Vitals (LCP, INP, CLS)?
+How do you optimize images and bundle size?
+How do you ensure cross-browser and cross-device compatibility?
+6. HTML, CSS & browser
+Flexbox vs Grid: when to use which?
+CSS specificity, and the box model (box-sizing)?
+How do you make a layout responsive? (Media queries, relative units, mobile-first.)
+What is semantic HTML and why does accessibility matter?
+localStorage vs sessionStorage vs cookies?
+What is CORS?
+7. Tooling & practical
+What does Next.js add over plain React? (SSR/SSG, routing, server components. You can speak to this from real experience.)
+How do you call APIs and handle loading/error states?
+How do you test React components? (Jest + React Testing Library.)
+Git: merge vs rebase, and how do you resolve conflicts?
+TypeScript with React: typing props, generics, interface vs type?
